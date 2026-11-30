@@ -1,0 +1,27 @@
+
+# IntelliJ
+.idea/
+*.iml
+
+# Java compiled files
+*.class
+out/
+target/
+
+# Gradle
+.gradle/
+build/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Environment files and secrets
+.env
+.env.*
+
+# OS files
+.DS_Store
+Thumbs.db
